@@ -1,8 +1,15 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-11-19",
-  summary:"2026-11-19 공개 업데이트: Sila와 Panasonic Energy의 Titan Silicon 다년간 상업 Offtake 계약을 반영했습니다. 계약 체결과 고객 Qualification·Qualified Output·실제 출하를 구분합니다.",
+  updatedAt:"2026-11-30",
+  summary:"2026-11-30 공개 업데이트: SK On의 실리콘계 음극활물질 미국 특허 등록을 반영했습니다. 공개 특허와 고객 Qualification·상업생산·실제 출하를 구분합니다.",
   items:[
+    {
+      date:"2026-11-24",
+      type:"Official Patent Grant · LiB / Materials",
+      title:"SK On — 실리콘계 음극활물질 미국 특허 등록",
+      text:"미국 특허청은 SK On의 US 12,811,136 B2를 등록했습니다. 공개 청구항은 리튬 실리케이트를 포함하는 실리콘계 재료와 리튬 함유 인산염 복합체, XRD peak 및 Li/P 조건을 다룹니다. 특허 등록은 공개 IP·소재조성 신호이며 고객 Qualification, PPAP, 상업생산, Qualified Output 또는 실제 출하를 뜻하지 않습니다.",
+      url:"https://patentsgazette.uspto.gov/week47/OG/html/1552-4/US12811136-20261124.html"
+    },
     {
       date:"2026-11-18",
       type:"Company Official · LiB / Commercialization",
