@@ -1,8 +1,15 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-11-30",
-  summary:"2026-11-30 공개 업데이트: SK On의 실리콘계 음극활물질 미국 특허 등록을 반영했습니다. 공개 특허와 고객 Qualification·상업생산·실제 출하를 구분합니다.",
+  updatedAt:"2026-12-03",
+  summary:"2026-12-03 공개 업데이트: Amprius의 Fremont 10 MWh SiCore battery pilot line 개소 예고를 반영했습니다. Cell Pilot Line 계획과 고객 Qualification·실제 출하·Si-C 소재 생산능력을 구분합니다.",
   items:[
+    {
+      date:"2026-12-01",
+      type:"Company Official · LiB / Pilot Manufacturing",
+      title:"Amprius — Fremont 10 MWh SiCore battery pilot line 개소 예고",
+      text:"Amprius는 2026년 12월 15일 Fremont 본사에서 확장된 10 MWh SiCore battery pilot line의 개소 행사를 개최한다고 발표했습니다. 이는 회사가 밝힌 셀 Pilot Line 규모이며 고객 Qualification, PPAP, 반복 생산의 Qualified Output, 실제 출하 또는 Si-C 소재 생산능력을 뜻하지 않습니다. 기존에 발표된 다른 미국 라인 계획과 시설·단계를 구분해야 하며, Cell MWh를 Si-C 소재 t/y나 Reactor 수로 환산할 수 없습니다.",
+      url:"https://ir.amprius.com/news-events/press-releases/detail/178/amprius-sets-december-2026-events-schedule"
+    },
     {
       date:"2026-11-24",
       type:"Official Patent Grant · LiB / Materials",
