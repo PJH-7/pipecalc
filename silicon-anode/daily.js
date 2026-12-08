@@ -7,7 +7,7 @@ const DAILY={
       date:"2026-12-08",
       type:"Company Official · LiB / Commercialization",
       title:"Group14–Amprius — SCC55 다년 상업 공급계약",
-      text:"Group14는 Amprius와 다년 상업 공급계약을 체결하고 미국 생산 SCC55를 Amprius SiCore 셀에 통합한다고 발표했습니다. 공개자료에는 공급량, 가격, 생산 라인 배정, 고객 Qualification 완료, Qualified Output, 실제 출하량과 공급 개시일이 없습니다. 계약 체결을 실제 출하나 생산공정 Scale-up 검증으로 해석할 수 없습니다.",
+      text:"Group14는 Amprius와 다년 상업 공급계약을 체결하고 미국 생산 SCC55를 Amprius SiCore 셀에 통합한다고 발표했습니다. 공개자료에는 고객 Qualification 완료, Qualified Output, 실제 출하량과 공급 개시일이 제시되지 않았습니다. 계약 체결을 실제 출하나 생산공정 Scale-up 검증으로 해석할 수 없습니다.",
       url:"https://group14.technology/resources/press-releases/group14-and-amprius-scale-u-s-battery-supply-chain-to-power-next-gen-defense-and-drone-applications/"
     },
     {
