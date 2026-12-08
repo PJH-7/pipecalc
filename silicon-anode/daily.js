@@ -1,8 +1,30 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-12-03",
-  summary:"2026-12-03 공개 업데이트: Amprius의 Fremont 10 MWh SiCore battery pilot line 개소 예고를 반영했습니다. Cell Pilot Line 계획과 고객 Qualification·실제 출하·Si-C 소재 생산능력을 구분합니다.",
+  updatedAt:"2026-12-09",
+  summary:"2026-12-09 공개 업데이트: Group14–Amprius 공급계약과 Samsung SDI·Honeycomb의 공개특허를 반영했습니다. 계약·특허를 고객 Qualification, Qualified Output, 실제 출하와 구분하며 공개 확인 범위만 제공합니다.",
   items:[
+    {
+      date:"2026-12-08",
+      type:"Company Official · LiB / Commercialization",
+      title:"Group14–Amprius — SCC55 다년 상업 공급계약",
+      text:"Group14는 Amprius와 다년 상업 공급계약을 체결하고 미국 생산 SCC55를 Amprius SiCore 셀에 통합한다고 발표했습니다. 공개자료에는 공급량, 가격, 생산 라인 배정, 고객 Qualification 완료, Qualified Output, 실제 출하량과 공급 개시일이 없습니다. 계약 체결을 실제 출하나 생산공정 Scale-up 검증으로 해석할 수 없습니다.",
+      url:"https://group14.technology/resources/press-releases/group14-and-amprius-scale-u-s-battery-supply-chain-to-power-next-gen-defense-and-drone-applications/"
+    },
+    {
+      date:"2026-12-03",
+      type:"Official Patent Publication · LiB / Materials",
+      title:"Samsung SDI — 저표면적 Si–C 복합재 미국 공개특허",
+      text:"US20260389019A1은 실리콘 나노입자와 비정질 탄소 복합체 표면의 흑연, 흑연 0.1~10 wt%, BET 비표면적 10 m²/g 이하 등을 공개합니다. 실시예 수치는 특정 특허 실험조건의 결과이며 상업 셀 성능, 고객 승인, 장기수명 또는 양산 성능을 뜻하지 않습니다.",
+      url:"https://patents.google.com/patent/US20260389019A1/en"
+    },
+    {
+      date:"2026-12-07",
+      type:"Official Patent Grant · LiB / Process Route",
+      title:"Honeycomb Battery — 실란 비사용 Si nanowire 제조 경로",
+      text:"US 12,785,088 B2는 실리콘 원료와 할로겐으로 silicon-halide vapor를 만들고 다공성 전도성 host 내부에서 Si nanowire를 형성하는 경로를 다룹니다. 실란 직접 사용을 피하더라도 할로겐·silicon-halide 취급, 부식, off-gas, 장기운전 검증은 별도 과제입니다. 특허 발행은 상업생산이나 실제 출하의 증거가 아닙니다.",
+      url:"https://patentsgazette.uspto.gov/week44/OG/html/1552-1/US12785088-20261103.html"
+    },
+
     {
       date:"2026-12-01",
       type:"Company Official · LiB / Pilot Manufacturing",
