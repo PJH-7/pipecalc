@@ -1,8 +1,29 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-12-09",
-  summary:"2026-12-09 공개 업데이트: Group14–Amprius 공급계약과 Samsung SDI·Honeycomb의 공개특허를 반영했습니다. 계약·특허를 고객 Qualification, Qualified Output, 실제 출하와 구분하며 공개 확인 범위만 제공합니다.",
+  updatedAt:"2026-12-11",
+  summary:"2026-12-11 공개 업데이트: Samsung SDI 저팽창 SCN 적용 셀, HPQ 조건부 예약, 대주전자재료 지원시설 투자기간 정정공시를 반영했습니다. 공개 확인 사실과 회사 주장·조건부 예약·지원시설 일정을 실제 Qualification, 생산 Capa 및 출하와 구분합니다.",
   items:[
+    {
+      date:"2026-12-09",
+      type:"Company Official · LiB / Cell Integration",
+      title:"Samsung SDI — 저팽창 SCN 적용 각형 EV 배터리",
+      text:"Samsung SDI는 저팽창 SCN(Silicon Carbon Nanocomposite) 음극재와 Ni 91% NCA 양극재를 적용한 고에너지밀도 각형 EV 배터리를 공개했습니다. 공개자료에는 silicon 함량, 팽창 측정조건, 고객 Qualification, Qualified Output, 실제 출하 및 소재 생산능력이 제시되지 않아 수상·제품 공개를 양산공정 검증으로 해석할 수 없습니다.",
+      url:"https://news.samsungsdi.com/ko/click?seq=536"
+    },
+    {
+      date:"2026-12-10",
+      type:"Company Official · LiB / Commercialization",
+      title:"HPQ Silicon — ENDURA+ MiniMax 조건부 예약",
+      text:"HPQ는 ENDURA+ MiniMax의 세 번째 조건부 예약과 누적 1,100대 예약을 발표했습니다. 조건부 예약은 사양·인증 충족을 전제로 하며 확정 주문, 실제 납품, 반복 생산의 Qualified Output 또는 상업생산 실적과 구분해야 합니다.",
+      url:"https://hpqsilicon.com/press-release/hpq-secures-third-endura-minimax-reservation/"
+    },
+    {
+      date:"2026-12-10",
+      type:"Regulatory Filing · Common / Investment",
+      title:"대주전자재료 — 시흥 지원시설 투자기간 연장",
+      text:"금융감독원 정정공시에 따르면 실리콘 음극재 제조시설 확장과 관련된 사무동·복지동 신축 투자 종료일이 2028년 3월 31일로 연장됐습니다. 공개판에는 투자금액을 복제하지 않습니다. 정정 대상은 지원시설이므로 이를 생산설비 Capa, 고객 Qualification, ramp-up 또는 상업생산 일정의 동일한 지연으로 해석할 수 없습니다.",
+      url:"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900687"
+    },
     {
       date:"2026-12-08",
       type:"Company Official · LiB / Commercialization",
