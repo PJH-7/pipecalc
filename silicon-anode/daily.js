@@ -1,8 +1,36 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-12-11",
-  summary:"2026-12-11 공개 업데이트: Samsung SDI 저팽창 SCN 적용 셀, HPQ 조건부 예약, 대주전자재료 지원시설 투자기간 정정공시를 반영했습니다. 공개 확인 사실과 회사 주장·조건부 예약·지원시설 일정을 실제 Qualification, 생산 Capa 및 출하와 구분합니다.",
+  updatedAt:"2026-12-18",
+  summary:"2026-12-18 공개 업데이트: 나노실리칸첨단소재 PPS 공급 주장, 1414 Degrees Prototype Cell 계획, Amprius Fremont 10 MWh Cell Pilot Line 개소, HPQ–Apogee 비구속 MOU를 반영했습니다. 공개 사실·회사 주장·계획 Capacity를 Qualification, Qualified Output 및 실제 출하와 구분합니다.",
   items:[
+    {
+      date:"2026-12-17",
+      type:"Company Official · LiB / Commercialization",
+      title:"HPQ Silicon–Apogee Power — 미국 18650 Cell Assembly JV 비구속 MOU",
+      text:"양사는 미국 18650 cell assembly JV 검토를 위한 비구속 MOU를 발표했습니다. 월 30만 cell·연 360만 cell은 초기 설계 목표이며 생산예측, 구매약정, 실제 출하가 아닙니다. 본계약, 투자승인, Line 설치·시운전, Qualification과 Shipment를 각각 확인해야 합니다.",
+      url:"https://hpqsilicon.com/press-release/hpq-signs-mou-with-apogee-power/"
+    },
+    {
+      date:"2026-12-16",
+      type:"Company Official · LiB / Pilot Manufacturing",
+      title:"Amprius — Fremont 10 MWh SiCore Pilot Line 개소",
+      text:"Amprius는 Fremont의 확장된 10 MWh SiCore battery pilot line 개소를 발표했습니다. 10 MWh는 Cell Pilot Line의 회사 표기 Capacity이며 Si-C 소재 t/y, Reactor/Train 수, Qualified Output 또는 실제 출하량과 동일하지 않습니다. 개소는 고객 Qualification·PPAP, 반복 On-spec 생산 또는 상업 양산 완료의 증거가 아닙니다.",
+      url:"https://amprius.com/amprius-advances-u-s-manufacturing-for-high-performance-ndaa-compliant-batteries/"
+    },
+    {
+      date:"2026-12-15",
+      type:"Company Official · LiB / Cell Development",
+      title:"1414 Degrees — SiNTL Prototype Cell 개발 일정",
+      text:"1414 Degrees는 RIT Battery Development Center에서 전극 제조조건을 설정하고 pouch·cylindrical prototype cell을 제작할 계획이라고 밝혔습니다. 첫 cell 목표는 2027년 3월, 파트너 제공 목표는 2027년 상반기입니다. 계획과 prototype 준비를 Qualification, serial production 또는 commercial shipment로 해석할 수 없습니다.",
+      url:"https://1414degrees.com.au/sintl-moves-from-material-to-cells/"
+    },
+    {
+      date:"2026-12-14",
+      type:"Company Official · LiB / Qualification",
+      title:"나노실리칸첨단소재 — 양산 전 샘플 공급 주장",
+      text:"회사는 실리콘 음극재를 양산 전 샘플(PPS) 수준으로 발전시켜 국내 셀 제조사에 공급했다고 설명했습니다. PPS 공급은 고객 승인, 확정 주문, 반복 양산, Qualified Output 또는 실제 출하와 다릅니다. 공개자료만으로 신규 공급량, Lot, 승인 여부, 반응기 형식 및 실제 생산능력을 확정할 수 없습니다.",
+      url:"https://ns-am.com/ir/37"
+    },
     {
       date:"2026-12-09",
       type:"Company Official · LiB / Cell Integration",
