@@ -1,8 +1,22 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-12-18",
-  summary:"2026-12-18 공개 업데이트: 나노실리칸첨단소재 PPS 공급 주장, 1414 Degrees Prototype Cell 계획, Amprius Fremont 10 MWh Cell Pilot Line 개소, HPQ–Apogee 비구속 MOU를 반영했습니다. 공개 사실·회사 주장·계획 Capacity를 Qualification, Qualified Output 및 실제 출하와 구분합니다.",
+  updatedAt:"2026-12-22",
+  summary:"2026-12-22 공개 업데이트: UNIST의 저압 전고체전지용 SiO/PreLiSi 연구와 POSCO Future M의 EV용 흑연 음극재 공급 공시 정정을 반영했습니다. 연구 Cell 결과와 인접 흑연 공급망 사실을 Si-C 상업화, Qualification 또는 실제 출하와 구분합니다.",
   items:[
+    {
+      date:"2026-12-21",
+      type:"Research Publication · SSB / Cell Integration",
+      title:"UNIST — 저압 전고체전지용 SiO/PreLiSi 복합 음극 연구",
+      text:"동료심사 논문은 저압 SiO 음극의 접촉망 단절을 분석하고 SiO와 사전 리튬화 Li–Si를 결합한 혼합 이온·전자 전도 구조를 제시했습니다. 10 MPa, 45°C, 0.5 C의 연구 Cell에서 100 cycle 후 두 번째 cycle 대비 77.0% 용량 유지와 10 cycle 후 9.7% 두께 증가를 보고했습니다. 연구 Cell 결과는 대면적 재현성, 고객 Qualification 또는 상업 양산의 증거가 아닙니다.",
+      url:"https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78812"
+    },
+    {
+      date:"2026-12-18",
+      type:"Regulatory Filing · LiB / Adjacent Supply Chain",
+      title:"POSCO Future M — EV용 흑연 음극재 공급 공시 정정",
+      text:"공식 공시에서 고객 조달전략 변경에 따라 기존 고니켈 양극재 공급계획이 EV용 흑연 음극재 공급계획으로 변경됐습니다. 공개자료에는 Si-C 조성, silicon 함량, Qualification 또는 실제 출하 정보가 없어 Si-C 상업화 진척으로 해석할 수 없습니다.",
+      url:"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800649"
+    },
     {
       date:"2026-12-17",
       type:"Company Official · LiB / Commercialization",
