@@ -1,8 +1,15 @@
 /* DAILY_UPDATE_START */
 const DAILY={
-  updatedAt:"2026-12-22",
-  summary:"2026-12-22 공개 업데이트: UNIST의 저압 전고체전지용 SiO/PreLiSi 연구와 POSCO Future M의 EV용 흑연 음극재 공급 공시 정정을 반영했습니다. 연구 Cell 결과와 인접 흑연 공급망 사실을 Si-C 상업화, Qualification 또는 실제 출하와 구분합니다.",
+  updatedAt:"2026-12-23",
+  summary:"2026-12-23 공개 업데이트: 구이저우성 Si-C 과제 공시와 E-Power JV의 100톤급 시범라인 계획을 반영했습니다. 과제 존재와 회사의 계획을 구분하며 시범라인을 상업생산, Qualification 또는 실제 출하로 해석하지 않습니다.",
   items:[
+    {
+      date:"2026-12-23",
+      type:"Public Notice + Company Announcement · LiB / Pilot Scale-up",
+      title:"E-Power JV — 구이저우 Si-C 과제·100톤급 시범라인 계획",
+      text:"구이저우성 과학기술청은 고비에너지·고안전 실리콘-탄소 음극 핵심소재 과제를 공시했습니다. E-Power는 JV Sunrise Guizhou가 산업화 Work Package에 참여하고 100톤급 시범라인을 구축할 계획이라고 발표했습니다. 공개자료만으로 100톤의 기간 기준, 생산설비 구성, 공정 Route, 준공·시운전, 고객 Qualification 또는 실제 출하를 확인할 수 없으므로 계획된 시범라인을 상업생산으로 해석하지 않습니다.",
+      url:"https://www.globenewswire.com/news-release/2026/12/22/3426117/0/en/e-power-s-joint-venture-takes-on-industrialization-work-in-approved-guizhou-provincial-silicon-carbon-anode-project.html"
+    },
     {
       date:"2026-12-21",
       type:"Research Publication · SSB / Cell Integration",
